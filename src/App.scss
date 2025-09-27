@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap");
+
+body {
+  background: linear-gradient(135deg, #281f35, #3d2e53);
+  color: #eee;
+  font-family: "Architects Daughter", cursive, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  text-align: center;
+  margin: 1em 0 0.5em;
+  color: #ff8a65;
+}
+
+.radio {
+  max-width: 70em;
+  margin: 0 auto;
+  padding: 2em;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5em;
+  margin-bottom: 2em;
+}
+
+.filters span {
+  padding: 0.5em 1em;
+  border: 2px solid #e36bae;
+  border-radius: 20px;
+  background-color: transparent;
+  color: #e36bae;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.filters span:hover,
+.filters .selected {
+  background: linear-gradient(135deg, #e36bae, #fb743e);
+  color: #fff;
+  border-color: transparent;
+  transform: scale(1.05);
+}
+
+.stations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5em;
+}
+
+.station {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid #4c3e5f;
+  border-radius: 15px;
+  padding: 1em;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.station:hover {
+  border-color: #e36bae;
+  transform: translateY(-5px);
+}
+
+.stationName {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1em;
+}
+
+.stationName img {
+  width: 2.5em;
+  height: 2.5em;
+  border-radius: 50%;
+  border: 2px solid #4c3e5f;
+  margin-right: 0.75em;
+  object-fit: cover;
+}
+
+.name {
+  flex-grow: 1;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: left;
+}
+
+audio {
+  width: 100%;
+}
+
+.rhap_container.player {
+  background-color: #4c3e5f;
+  padding: 0.5em 1em;
+  border-radius: 10px;
+}
+
+.rhap_stacked .rhap_controls-section {
+  margin-top: 0 !important;
+}
+
+.rhap_controls-section .rhap_volume-controls {
+  justify-content: center;
+}
+
+.rhap_controls-section .rhap_main-controls button[aria-label="Play"] svg path {
+  fill: #ffffff !important;
+}
+
+.rhap_controls-section .rhap_main-controls button[aria-label="Pause"] svg path {
+  fill: #e36bae !important;
+}
+
+@media (max-width: 768px) {
+  .stationName {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .stationName img {
+    margin-bottom: 0.5em;
+  }
+
+  .name {
+    text-align: center;
+  }
+}
